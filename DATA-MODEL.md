@@ -1,4 +1,4 @@
-#DATA MODEL 
+# DATA MODEL 
 ```
 
   const userSchema = new mongoose.Schema({
