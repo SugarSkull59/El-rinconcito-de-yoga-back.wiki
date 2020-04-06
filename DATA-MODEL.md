@@ -50,17 +50,17 @@
       type: String,
       required: true
     },
-    direccion: {
+    direction: {
       type: String,
       required: true
     }, 
-    provincia: {
+    province: {
       type: String,
       required: true
     }, 
     schedule: {
       type: String,
-      required: true
+      required: false
     },
     email: {
       type: String,
@@ -80,7 +80,7 @@
     },
     social_web: {
       type: String,
-      required: true
+      required: false
     },
     description: {
       type: String,
@@ -89,19 +89,19 @@
     opinion: [OpinionSchema],
     teachers: {
       type: [String],
-      required: true
+      required: false
     },
     type_of_yoga: [{
-      type: mongoose.Schema.types.ObjectId,
+      type: mongoose.Schema.Types.ObjectId,
       ref: yogaTypeSchema
     }],
     price_range_min: {
       type: Number,
-      required: true
+      required: false
     },
     price_range_max: {
       type: Number,
-      required: true
+      required: false
     },
     google_map_embed_iframe: String,
     geo: {
@@ -121,8 +121,8 @@
 
   const opinionSchema = new mongoose.Schema({
     user: {
-      type: mongoo.se....,
-      ref: userSchçe 
+      type: mongoose.Schema.Types.ObjectId
+      ref: userSchema 
     },
     text: String,
     rate: {
