@@ -52,7 +52,7 @@
     },
     direction: {
       type: String,
-      required: true
+      required: false
     }, 
     province: {
       type: String,
@@ -64,11 +64,11 @@
     },
     email: {
       type: String,
-      required: true
+      required: false
     },
     phone: {
       type: String,
-      required: true
+      required: false
     },
     social_fb: {
       type: String,
