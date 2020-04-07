@@ -7,25 +7,27 @@ POST http://localhost:3000/api/auth/signup
 ### AUTHENTICATION ENDPOINTS
 METHOD | URL                | What does it do
 -------|--------------------|---------------------------------
-POST   | `auth/signup`  | Create a new account
-POST   | `auth/login`   | Authenticates a user
+POST   | `auth/signup`      | Create a new account
+POST   | `auth/login`       | Authenticates a user
 
-### ENDPOINTS (Rutas de backend)
+### ENDPOINTS 
 
-METHOD | URL                     | What does it do
--------|-------------------------|---------------------------------
-| GET  | /centers                | List of centers|
-| GET  | /center/:id             | Information of a center|
-| GET  | /product                | List of products|
-| GET  | /products/:id           | Information of a product|
+METHOD | URL                             | What does it do
+-------|-------------------------------- |---------------------------------
+| GET  | /centers                        | List of centers|
+| GET  | /centers/:centerId              | Information of a center|
+| GET  | /centers/:centerId/opinions     | Opinions of a center|
+| POST | /centers/:centerId/opinions     | Add an opinion |
 
-### ROUTES - FRONT
-METHOD | URL                     | What does it do
--------|-------------------------|---------------------------------
-| GET  | /home                   | Main page|
-| GET  | /yoga                   | Yoga general information, benefits and types|
-| GET  | /centers                | List of centers|
-| GET  | /center/:id             | Information of a center|
-| GET  | /product                | List of products|
-| GET  | /products/:id           | Information of a product|
+
+
+
+METHOD    | URL                                    | What does it do
+-------   |----------------------------------------|---------------------------------
+| GET     | users/:userId/                         | User's information|
+| PUT     | users/:userId                          | Update user's information |
+| DELETE  | users/:userId                          | Delete an user|
+| GET     | users/:userId/favourite                | See the favourite center of an user|
+| POST    | users/:userId/favourites               | Add a favourite center|
+| DELETE  | users/:userId/favourites/:centerId     | Delete a favourite center|
 
